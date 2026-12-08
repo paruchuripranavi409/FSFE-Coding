@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+<title>JavaScript Types</title>
+<style>
+body { font: 16px Arial; background: #eef4fa; padding: 18px; }
+main { background: white; padding: 18px; border-radius: 10px; }
+button { background: #125b8c; color: white; padding: 10px; border: 0; }
+pre { white-space: pre-wrap; color: #134c3c; }
+</style>
+<body>
+<main>
+  <h2>Online shopping - product details</h2>
+  <button id="run">Show result</button>
+  <pre id="out" aria-live="polite"></pre>
+</main>
+<script>
+const out = document.querySelector("#out");
+function show(text) { out.textContent += text + "\n"; }
+document.querySelector("#run").onclick = () => {
+  out.textContent = "";
+  const product = { name: "Bag", price: 500, inStock: true };
+  show(product.name + " : " + typeof product.name);
+  show(product.price + " : " + typeof product.price);
+  show(product.inStock + " : " + typeof product.inStock);
+  show("Product : " + typeof product);
+};
+</script>
+</body>
+</html>
